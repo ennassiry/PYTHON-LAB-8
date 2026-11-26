@@ -28,6 +28,12 @@
 
 <img width="603" height="362" alt="image" src="https://github.com/user-attachments/assets/e68fed7a-fd9f-48bd-8729-fe343bde45f3" />
 
+# 📌 Exercice 3 :
+
+### ▶️ Exécution
+
+
+<img width="705" height="374" alt="image" src="https://github.com/user-attachments/assets/d94466ae-646b-4a9d-8d47-6ae5667918ee" />
 
 ## 👨‍💻 Auteur
 
