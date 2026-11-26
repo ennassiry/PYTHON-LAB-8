@@ -1,0 +1,8 @@
+
+[2026-11-26 19:39:49.910950] Debut du traitement : operations.csv
+[2026-11-26 19:39:49.913773] Operation : connexion | Resultat : CONNEXION
+[2026-11-26 19:39:49.913876] Operation : lecture | Resultat : LECTURE
+[2026-11-26 19:39:49.913935] Operation : modification | Resultat : MODIFICATION
+[2026-11-26 19:39:49.913989] Operation : suppression | Resultat : SUPPRESSION
+[2026-11-26 19:39:49.914044] Operation : deconnexion | Resultat : DECONNEXION
+[2026-11-26 19:39:49.914076] Fin du traitement avec succes.
